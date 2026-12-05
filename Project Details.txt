@@ -1,0 +1,44 @@
+Barcode Scanner
+
+Programming Language: Python 3.10+
+Desktop GUI: Tkinter
+Libraries: OpenCV, ZXing-C++, Pillow
+Platforms: Windows, macOS, Linux
+
+Software features
+- Live webcam scanning: Detect barcodes directly through a connected camera.
+- Image scanning: Upload JPG, PNG, BMP, or TIFF images.
+- Multiple barcode formats: Support QR Code, EAN-13, EAN-8, UPC-A, Code 128, Code 39, ITF, Data Matrix, PDF417, and other formats supported by ZXing-C++.
+- Multiple detections: Read several barcodes from one image or camera frame.
+- Visual detection: Draw bounding boxes around recognized barcodes.
+- Scan history: Display detected values, formats, and timestamps.
+- Duplicate filtering: Avoid repeatedly recording the same barcode during live scanning.
+- CSV export: Save scanning results for Excel or inventory management.
+- Copy barcode data: Copy detected values to the clipboard.
+- Camera controls: Start and stop scanning.
+- Local processing: No cloud service or API key required.
+
+
+How to install and run
+Step 1: Download and extract the ZIP file.
+Step 2: Open the extracted folder in VS Code or a terminal.
+Step 3: Install the required Python packages:
+Bash
+python -m pip install -r requirements.txt
+
+Step 4: Run the software:
+Bash
+python barcode_scanner.py
+
+Step 5: Select your camera and click Start Camera, or choose Scan Image to read a barcode from a saved picture.
+
+Supported barcode formats
+Format			Common application
+EAN-13 / EAN-8		Retail products
+UPC-A / UPC-E		Product identification
+Code 128		Shipping and inventory
+Code 39			Industrial labeling
+QR Code			Websites, payments, information
+Data Matrix		Manufacturing and electronics
+PDF417			Documents and identification
+ITF			Cartons and logistics
